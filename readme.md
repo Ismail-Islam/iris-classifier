@@ -54,10 +54,13 @@ iris-classifier/
 │   └── train.py          # reproducible CLI script
 ├── tests/
 │   └── test_train.py     # basic pytest
-├── outputs/              # created automatically (model & figures)
+├── outputs/
+│   ├── confusion_matrix.png
+│   └── model.joblib
+├── .gitattributes
 ├── .gitignore
-├── LICENSE
-├── README.md
+├── license.txt
+├── readme.md
 └── requirements.txt
 ```
 
@@ -71,4 +74,4 @@ Checks that the model's test accuracy is at least 0.9 and that the confusion-mat
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [license.txt](license.txt).
