@@ -1,6 +1,0 @@
-# Normalise line endings across Windows/macOS/Linux
-* text=auto
-
-# Binary files
-*.png binary
-*.joblib binary
